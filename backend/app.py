@@ -30,11 +30,13 @@ class UserCredentials(BaseModel):
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    "http://127.0.0.1:5500",
-    "http://localhost:5500"
-],
-     allow_methods=["*"],
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+        "https://secure-cloud-frontend.vercel.app"
+    ],
+    allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["Content-Disposition"]
 )
 
 def is_strong_password(password: str):
