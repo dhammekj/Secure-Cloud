@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+supabase
+python-jose[cryptography]
+passlib
+pillow
+imagehash
+cryptography
+python-multipart
