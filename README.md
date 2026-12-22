@@ -44,7 +44,7 @@ It was developed collaboratively as a Computer Engineering mini-project and subs
 
 ### 3. Dashboard
 
-![Dashboard](screenshots/dashbaord.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### 4. File Management
 
