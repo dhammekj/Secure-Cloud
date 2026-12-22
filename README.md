@@ -62,6 +62,41 @@ It was developed collaboratively as a Computer Engineering mini-project and subs
 |---|---|
 | ![Delete Confirmation](screenshots/delete%20alert.png) | ![Delete Success](screenshots/delete%20success.png) |
 
+## Backend & Security Implementation
+
+### 1. Secure Password Storage — MongoDB Atla
+
+User passwords are hashed using PBKDF2-SHA256 before being stored in MongoDB Atlas.
+
+![Password Hashing](./screenshots/mongodb-password-hash.png)
+
+### 2. MongoDB Atlas — File Deduplication
+
+SHA-256 and perceptual hashing are used to detect duplicate files and visually similar images.
+
+![File Deduplication](./screenshots/mongodb-file-metadata.png)
+
+### 3. Supabase — Encrypted Cloud Storage
+
+### Supabase — Encrypted Cloud Storage
+
+Encrypted files are stored in Supabase Storage using unique
+object identifiers (UUIDs) instead of their original filenames.
+
+![Supabase Cloud Storage](screenshots/supabase-cloud-storage.png)
+
+### 4. Supabase — Private Bucket Configuration
+
+The storage bucket is configured as private to prevent unrestricted public access.
+
+![Private Bucket](./screenshots/supabase-private-bucket.png)
+
+---
+
+> **Security Note:** Sensitive database values have been redacted from the screenshots. These demonstrations illustrate the implemented security mechanisms and cloud infrastructure, rather than an independent security audit.
+
+---
+
 
 ## 🛠️ Technology Stack
 
