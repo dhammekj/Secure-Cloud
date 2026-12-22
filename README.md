@@ -78,8 +78,6 @@ SHA-256 and perceptual hashing are used to detect duplicate files and visually s
 
 ### 3. Supabase — Encrypted Cloud Storage
 
-### Supabase — Encrypted Cloud Storage
-
 Encrypted files are stored in Supabase Storage using unique
 object identifiers (UUIDs) instead of their original filenames.
 
