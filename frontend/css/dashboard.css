@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -12,13 +13,15 @@ body {
     overflow: hidden;
 }
 
-/* Layout */
+/* ================= LAYOUT ================= */
+
 .dashboard {
     display: flex;
     height: 100vh;
 }
 
 /* ================= SIDEBAR ================= */
+
 .sidebar {
     width: 240px;
     background: #050816;
@@ -51,6 +54,7 @@ body {
 }
 
 /* ================= MAIN ================= */
+
 .main-content {
     flex: 1;
     padding: 40px;
@@ -58,6 +62,7 @@ body {
 }
 
 /* Glass Card */
+
 .section,
 .storage-box {
     background: rgba(255, 255, 255, 0.05);
@@ -89,7 +94,8 @@ body {
     margin-bottom: 20px;
 }
 
-/* Inputs */
+/* ================= INPUTS ================= */
+
 input {
     width: 100%;
     max-width: 400px;
@@ -106,7 +112,8 @@ input:focus {
     border-color: #00f2ff;
 }
 
-/* Buttons */
+/* ================= BUTTONS ================= */
+
 button {
     padding: 12px 25px;
     background: linear-gradient(90deg, #00f2ff, #00ff9c);
@@ -123,6 +130,7 @@ button:hover {
 }
 
 /* ================= STORAGE ================= */
+
 .progress-bar {
     height: 12px;
     background: #1f2a48;
@@ -139,6 +147,7 @@ button:hover {
 }
 
 /* ================= TABLE ================= */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -153,33 +162,38 @@ th {
 
 td {
     padding: 12px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     color: #ddd;
 }
 
 /* ================= ANIMATION ================= */
+
 @keyframes fadeIn {
     from {
         opacity: 0;
         transform: translateY(10px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
-/* Overlay */
+
+/* ================= MODAL OVERLAY ================= */
+
 .modal-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,0.6);
+    background: rgba(0, 0, 0, 0.6);
     display: none;
     justify-content: center;
     align-items: center;
     z-index: 9999;
 }
 
-/* Modal Box */
+/* ================= MODAL BOX ================= */
+
 .modal-box {
     background: #1b2338;
     padding: 40px 30px;
@@ -189,10 +203,11 @@ td {
     position: relative;
     animation: popIn 0.3s ease;
     color: white;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
-/* Green circle icon */
+/* ================= SUCCESS MODAL ================= */
+
 .modal-icon {
     width: 70px;
     height: 70px;
@@ -207,7 +222,7 @@ td {
     top: -35px;
     left: 50%;
     transform: translateX(-50%);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
 .modal-box h2 {
@@ -215,6 +230,11 @@ td {
     margin-bottom: 15px;
     font-size: 22px;
     color: #00ff9c;
+}
+
+.modal-box p {
+    color: #ccc;
+    font-size: 14px;
 }
 
 .modal-btn {
@@ -232,27 +252,53 @@ td {
     background: #43a047;
 }
 
+/* ================= MODAL ANIMATION ================= */
+
 @keyframes popIn {
     from {
         transform: scale(0.7);
         opacity: 0;
     }
+
     to {
         transform: scale(1);
         opacity: 1;
     }
 }
-.modal-box p {
-    color: #ccc;
-    font-size: 14px;
+
+/* ================= WARNING MODAL ================= */
+
+#successModal.warning .modal-icon {
+    background: #f59e0b;
 }
 
+#successModal.warning h2 {
+    color: #f59e0b;
+}
 
-input:-webkit-autofill,
-input:-webkit-autofill:hover,
-input:-webkit-autofill:focus,
-input:-webkit-autofill:active {
-    -webkit-box-shadow: 0 0 0 1000px #141414 inset !important;
-    -webkit-text-fill-color: #ffffff !important;
-    caret-color: #ffffff;
+#successModal.warning .modal-btn {
+    background: #f59e0b;
+    color: #000;
+}
+
+#successModal.warning .modal-btn:hover {
+    background: #d97706;
+}
+
+/* ================= ERROR MODAL ================= */
+
+#successModal.error .modal-icon {
+    background: #ef4444;
+}
+
+#successModal.error h2 {
+    color: #ef4444;
+}
+
+#successModal.error .modal-btn {
+    background: #ef4444;
+}
+
+#successModal.error .modal-btn:hover {
+    background: #dc2626;
 }
